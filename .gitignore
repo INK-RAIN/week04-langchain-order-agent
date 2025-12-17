@@ -1,0 +1,18 @@
+# Environments
+.env
+.venv/
+venv/
+__pycache__/
+
+# Sensitive Data
+DsKey
+ENVIRONMENT_MEMORY.md
+*.key
+*.token
+
+# IDE
+.vscode/
+.idea/
+
+# Python
+*.pyc
